@@ -3,7 +3,7 @@
 $ python3 manage.py startapp App_Soc
 ```
 
-## App views.py
+## App_Soc views.py
 ```
 from django.shortcuts import render
 from django.http import HttpResponse
@@ -13,7 +13,7 @@ def student(request):
     return HttpResponse("Hello My Students")
 ```
 
-## App urls.py
+## App_Soc urls.py
 ```
 from django.urls import path
 from . import views
