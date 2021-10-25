@@ -1,3 +1,8 @@
+## Create new App
+```
+$ python3 manage.py startapp App_Soc
+```
+
 ## App views.py
 ```
 from django.shortcuts import render
