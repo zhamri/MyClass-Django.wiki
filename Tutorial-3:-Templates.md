@@ -1,0 +1,33 @@
+## Update PKOB/settings.py
+```
+INSTALLED_APPS = [
+    'django.contrib.admin',
+    'django.contrib.auth',
+    'django.contrib.contenttypes',
+    'django.contrib.sessions',
+    'django.contrib.messages',
+    'django.contrib.staticfiles',
+    'App_Soc',
+]
+```
+
+## Create Templates Folder
+```
+App_Soc/templates/App_Soc
+```
+
+## Create `student.html` file
+> App_Soc/templates/App_Soc/student.html
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Page</title>
+</head>
+<body>
+<h1>This is the student page</h1>
+<h3>Student Soc</h3>
+</body>
+</html>
+```
