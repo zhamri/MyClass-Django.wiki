@@ -1,4 +1,5 @@
-## Create lecturer.html file
+## Create `lecturer.html` file
+> App_Soc/templates/App_Soc/lecturer.html
 ```
 <!DOCTYPE html>
 <html lang="en">
