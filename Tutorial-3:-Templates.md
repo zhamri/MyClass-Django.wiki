@@ -31,3 +31,9 @@ App_Soc/templates/App_Soc
 </body>
 </html>
 ```
+
+## Update App_Soc/views.py
+```
+def student(request):
+    return render(request, 'App_Soc/student.html')
+```
