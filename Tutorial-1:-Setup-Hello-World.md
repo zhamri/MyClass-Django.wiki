@@ -3,7 +3,7 @@
 $ python3 manage.py startapp App_Soc
 ```
 
-## App_Soc/views.py
+## Update App_Soc/views.py
 ```
 from django.shortcuts import render
 from django.http import HttpResponse
@@ -13,7 +13,7 @@ def student(request):
     return HttpResponse("Hello My Students")
 ```
 
-## App_Soc/urls.py
+## Create App_Soc/urls.py
 ```
 from django.urls import path
 from . import views
@@ -23,7 +23,7 @@ urlpatterns = [
 ]
 ```
 
-## PKOB/urls.py
+## Update PKOB/urls.py
 ```
 from django.contrib import admin
 from django.urls import path, include
@@ -32,4 +32,9 @@ urlpatterns = [
     path('admin/', admin.site.urls),
     path('pkob/', include('App_Soc.urls')),
 ]
+```
+
+## Run
+```
+http://127.0.0.1:8000/pkob/student/
 ```
