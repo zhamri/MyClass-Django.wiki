@@ -10,6 +10,7 @@
 <body>
 <h1>This is the lecturer page</h1>
 <h3>{{ name }}</h3>
+<h3>{{ school }}</h3>
 </body>
 </html>
 ```
@@ -22,7 +23,8 @@ from django.shortcuts import render
 
 def lecturer(request):
     name = "Zhamri Che Ani"
-    return render(request, 'App_Soc/lecturer.html',  context={'name': name})
+    school = "School of Computing"
+    return render(request, 'App_Soc/lecturer.html',  context={'name': name, 'school': school})
 ```
 
 ## Run
