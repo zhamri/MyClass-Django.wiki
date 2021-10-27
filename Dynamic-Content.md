@@ -1,0 +1,30 @@
+## Create lecturer.html file
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Page</title>
+</head>
+<body>
+<h1>This is the lecturer page</h1>
+<h3>{{ name }}</h3>
+</body>
+</html>
+```
+
+
+## Update App_Soc/views.py
+```
+from django.shortcuts import render
+
+
+def lecturer(request):
+    name = "Zhamri Che Ani"
+    return render(request, 'App_Soc/lecturer.html',  context={'name': name})
+```
+
+## Run
+```
+http://127.0.0.1:8000/pkob/lecturer/
+```
