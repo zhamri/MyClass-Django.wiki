@@ -37,3 +37,8 @@ App_Soc/templates/App_Soc
 def student(request):
     return render(request, 'App_Soc/student.html')
 ```
+
+## Run
+```
+http://127.0.0.1:8000/pkob/student/
+```
