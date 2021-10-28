@@ -42,3 +42,6 @@ def student(request):
 ```
 http://127.0.0.1:8000/pkob/student/
 ```
+
+## References
+1. https://djangobook.com/mdj2-django-templates/
