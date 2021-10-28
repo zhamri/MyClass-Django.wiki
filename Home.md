@@ -11,6 +11,7 @@
 
 
 ## Python
+1. https://github.com/zhamri/MyClass-Python/wiki
 1. https://www.w3schools.com/python/default.asp
 1. https://www.javatpoint.com/python-tutorial
 
