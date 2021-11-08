@@ -67,7 +67,13 @@ $ python3 manage.py createsuperuser
 > File: /Users/zhamri/PycharmProjects/PKOB-Project/db.sqlite3  
 > URL: jdbc:sqlite:/Users/zhamri/PycharmProjects/PKOB-Project/db.sqlite3  
 
-
+Test Connection Message
+```
+DBMS: SQLite (ver. 3.34.0)
+Case sensitivity: plain=mixed, delimited=mixed
+Driver: SQLite JDBC (ver. 3.34.0, JDBC2.1)
+Ping: 23 ms
+```
 
 ## References:
 
