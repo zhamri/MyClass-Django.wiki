@@ -62,6 +62,12 @@ $ python3 manage.py migrate
 $ python3 manage.py createsuperuser
 ```
 
+## Example of Database Setting in PyCharm
+> Name: PKOB-sqlite  
+> File: /Users/zhamri/PycharmProjects/PKOB-Project/db.sqlite3  
+> URL: jdbc:sqlite:/Users/zhamri/PycharmProjects/PKOB-Project/db.sqlite3  
+
+
 
 ## References:
 
