@@ -1,6 +1,6 @@
 ## Create `student_report.html` file
 > App_Soc/templates/App_Soc/student_report.html
-```
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -18,7 +18,7 @@
 ```
 
 ## Update App_Soc/views.py
-```
+```python
 from django.shortcuts import render
 
 
@@ -28,7 +28,7 @@ def student_report(request):
 ``` 
 
 ## Update App_Soc/urls.py
-```
+```python
 from django.urls import path
 from . import views
 
