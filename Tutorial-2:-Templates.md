@@ -1,5 +1,5 @@
 ## Update PKOB/settings.py
-```
+```python
 INSTALLED_APPS = [
     'django.contrib.admin',
     'django.contrib.auth',
@@ -18,7 +18,7 @@ App_Soc/templates/App_Soc
 
 ## Create `student.html` file
 > App_Soc/templates/App_Soc/student.html
-```
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -33,7 +33,7 @@ App_Soc/templates/App_Soc
 ```
 
 ## Update App_Soc/views.py
-```
+```python
 def student(request):
     return render(request, 'App_Soc/student.html')
 ```
