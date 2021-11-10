@@ -1,7 +1,7 @@
 ## Create `index.html` file
 >[project_folder]/templates/index.html
 
-```
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -15,7 +15,7 @@
 ```
 
 ## Create PKOB/views.py
-```
+```python
 from django.shortcuts import render
 
 
@@ -24,7 +24,7 @@ def index(request):
 ```
 
 ## Update PKOB/urls.py
-```
+```python
 from django.contrib import admin
 from django.urls import path, include
 
