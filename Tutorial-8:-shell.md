@@ -8,14 +8,14 @@ Type "help", "copyright", "credits" or "license" for more information.
 ```
 
 ## Display all objects
-```
+```python
 >>> from App_Customer.models import Customer
 >>> Customer.objects.all()
 <QuerySet []>
 ```
 
 ## Add a new record
-```
+```python
 >>> from App_Customer.models import Customer
 >>> zhamri=Customer(ic_no="123456789012", name="Zhamri che Ani", phone_no="0194567890", poskod="06010")
 >>> zhamri.save()
