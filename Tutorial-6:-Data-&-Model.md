@@ -1,5 +1,5 @@
 ## Update App_Soc/models.py
-```
+```python
 from django.db import models
 
 
@@ -23,7 +23,7 @@ $ python3 manage.py createsuperuser
 
 
 ## Update App_Soc/admin.py
-```
+```python
 from django.contrib import admin
 from . models import Student
 
