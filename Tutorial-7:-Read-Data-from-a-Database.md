@@ -1,5 +1,5 @@
 ## Modify App_Soc/views.py
-```
+```python
 from django.shortcuts import render
 from .models import Student
 
@@ -11,7 +11,7 @@ def student_report(request):
 
 
 ## Modify `student_report.html` file
-```
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
