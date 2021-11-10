@@ -24,6 +24,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 (InteractiveConsole)
 >>> 
 ```
+> Use quit() or Ctrl-D to exit
 
 ## Display all objects
 ```python
@@ -44,5 +45,9 @@ Type "help", "copyright", "credits" or "license" for more information.
 >>> Customer.objects.all()
 <QuerySet [<Customer: Customer object (123456789012)>, <Customer: Customer object (223456789012)>]>
 >>> 
-
 ```
+
+
+
+## References
+1. https://docs.djangoproject.com/en/3.2/ref/validators/
