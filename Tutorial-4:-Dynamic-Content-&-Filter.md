@@ -1,6 +1,6 @@
 ## Create `lecturer.html` file
 > App_Soc/templates/App_Soc/lecturer.html
-```
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -17,7 +17,7 @@
 
 
 ## Update App_Soc/views.py
-```
+```python
 from django.shortcuts import render
 
 
