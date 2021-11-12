@@ -62,6 +62,13 @@ Without def _ _str_ _(self)
 >>> 
 ```
 
+## Delete a record
+```python
+>>> customer=Customer.objects.all()[2]
+>>> customer.delete()
+(1, {'App_Customer.Customer': 1})
+```
+
 ## Delete all records
 ```python
 >>> from App_Customer.models import Customer
@@ -76,6 +83,15 @@ Without def _ _str_ _(self)
 <QuerySet []>
 ```
 
+## Update a record
+```
+>>> customer=Customer.objects.all()[1]
+>>> customer.name
+'Akmal Fikri Zhamri'
+>>> customer.name = 'Akmal Akmal'
+>>> customer.name
+'Akmal Akmal'
+```
 
 
 ## References
