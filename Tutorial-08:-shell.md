@@ -95,6 +95,9 @@ Without def _ _str_ _(self)
 
 
 ## References
+1. https://docs.djangoproject.com/en/3.1/topics/db/queries/#deleting-objects
+1. https://docs.djangoproject.com/en/3.0/ref/models/querysets/#bulk-update
+1. https://docs.djangoproject.com/en/3.0/ref/models/querysets/#bulk-create
 1. https://docs.djangoproject.com/en/dev/ref/models/instances/#saving-objects
 1. https://docs.djangoproject.com/en/dev/ref/models/querysets/#django.db.models.query.QuerySet.bulk_create
 1. https://docs.djangoproject.com/en/3.2/ref/validators/
