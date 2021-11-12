@@ -1,4 +1,4 @@
-## Modify App_Soc/views.py
+## Modify App_Soc/`views.py`
 ```python
 from django.shortcuts import render
 from .models import Student
