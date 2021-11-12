@@ -14,7 +14,7 @@
 </html>
 ```
 
-## Create PKOB/views.py
+## Create PKOB/`views.py`
 ```python
 from django.shortcuts import render
 
@@ -23,7 +23,7 @@ def index(request):
     return render(request, 'index.html')
 ```
 
-## Update PKOB/urls.py
+## Update PKOB/`urls.py`
 ```python
 from django.contrib import admin
 from django.urls import path, include
