@@ -16,7 +16,7 @@
 ```
 
 
-## Update App_Soc/views.py
+## Update App_Soc/`views.py`
 ```python
 from django.shortcuts import render
 
