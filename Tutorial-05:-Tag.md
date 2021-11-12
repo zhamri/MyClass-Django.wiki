@@ -17,7 +17,7 @@
 </html>
 ```
 
-## Update App_Soc/views.py
+## Update App_Soc/`views.py`
 ```python
 from django.shortcuts import render
 
@@ -27,7 +27,7 @@ def student_report(request):
     return render(request, 'App_Soc/student_report.html', context={'student_list': student_list})
 ``` 
 
-## Update App_Soc/urls.py
+## Update App_Soc/`urls.py`
 ```python
 from django.urls import path
 from . import views
