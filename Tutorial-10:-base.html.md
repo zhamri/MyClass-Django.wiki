@@ -71,7 +71,7 @@ def customer_detail(request, ic_no):
     return render(request, 'App_Customer/customer_detail.html', context={'customer': customer})
 ```
 
-## Update PKOB/urls.py
+## Update PKOB/`urls.py`
 ```python
 from django.contrib import admin
 from django.urls import path, include
