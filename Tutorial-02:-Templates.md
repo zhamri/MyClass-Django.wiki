@@ -1,4 +1,4 @@
-## Update PKOB/settings.py
+## Update PKOB/`settings.py`
 ```python
 INSTALLED_APPS = [
     'django.contrib.admin',
@@ -32,7 +32,7 @@ App_Soc/templates/App_Soc
 </html>
 ```
 
-## Update App_Soc/views.py
+## Update App_Soc/`views.py`
 ```python
 def student(request):
     return render(request, 'App_Soc/student.html')
