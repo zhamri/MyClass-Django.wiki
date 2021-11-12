@@ -81,3 +81,12 @@ urlpatterns = [
     path('<int:ic_no>', views.customer_detail, name="customer-detail"),
 ]
 ```
+
+## Run
+```
+http://127.0.0.1:8000/pkob/customer/
+
+http://127.0.0.1:8000/pkob/123
+
+http://127.0.0.1:8000/pkob/123456789012
+```
