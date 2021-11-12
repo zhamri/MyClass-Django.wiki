@@ -14,6 +14,9 @@ class Customer(models.Model):
     parlimen = models.CharField(max_length=20, verbose_name='Parlimen')
     state = models.CharField(max_length=20, verbose_name='Negeri')
     poskod = models.IntegerField(verbose_name='Poskod')
+
+    def __str__(self):
+        return f"{self.ic_no}-{self.name}, {self.income}"
 ```
 
 ## Run shell
@@ -36,6 +39,18 @@ Type "help", "copyright", "credits" or "license" for more information.
 ## Add new records
 ```python
 >>> from App_Customer.models import Customer
+>>> Customer.objects.create(ic_no="123456789012", name="Zhamri che Ani", phone_no="0194567890", poskod="06010", income=2000)
+<Customer: 123456789012-Zhamri che Ani, 2000>
+>>> Customer.objects.create(ic_no="123", name="Akmal Fikri Zhamri", phone_no="0194567891", poskod="06010", income=5000)
+<Customer: 123-Akmal Fikri Zhamri, 5000>
+>>> Customer.objects.all()
+<QuerySet [<Customer: 123-Akmal Fikri Zhamri, 5000>, <Customer: 123456789012-Zhamri che Ani, 2000>]>
+```
+
+OR
+
+Without def _ _str_ _(self)
+```python
 >>> zhamri=Customer(ic_no="123456789012", name="Zhamri che Ani", phone_no="0194567890", poskod="06010")
 >>> zhamri.save()
 >>> akmal=Customer(ic_no="223456789012", name="Akmal Fikri Zhamri", phone_no="0194567891", poskod="06010")
@@ -47,7 +62,23 @@ Type "help", "copyright", "credits" or "license" for more information.
 >>> 
 ```
 
+## Delete all records
+```python
+>>> from App_Customer.models import Customer
+>>> Customer.objects.all()
+<QuerySet [<Customer: 123-Zhamri che Ani, 0>, <Customer: 222-Akmal Fikri Zhamri, 0>, <Customer: 123456789012-Zhamri che Ani, 0>]>
+>>> 
+>>> x = Customer.objects.all()
+>>> x.delete()
+(3, {'App_Customer.Customer': 3})
+>>> 
+>>> Customer.objects.all()
+<QuerySet []>
+```
+
 
 
 ## References
+1. https://docs.djangoproject.com/en/dev/ref/models/instances/#saving-objects
+1. https://docs.djangoproject.com/en/dev/ref/models/querysets/#django.db.models.query.QuerySet.bulk_create
 1. https://docs.djangoproject.com/en/3.2/ref/validators/
