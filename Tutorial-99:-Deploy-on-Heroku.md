@@ -1,0 +1,10 @@
+## References
+1. https://signup.heroku.com/
+1. https://devcenter.heroku.com/articles/getting-started-with-python
+1. https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
+1. https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup
+1. https://github.com/heroku/python-getting-started
+1. https://devcenter.heroku.com/categories/python-support
+1. https://devcenter.heroku.com/articles/deploying-python
+1. https://docs.djangoproject.com/en/3.2/ref/settings/
+1. https://docs.djangoproject.com/en/3.2/howto/deployment/
