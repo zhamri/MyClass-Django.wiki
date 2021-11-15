@@ -19,6 +19,7 @@ $ brew install heroku/brew/heroku
 ```
 
 ## Login & Create git remote
+> get the command from https://dashboard.heroku.com/apps/pkob/deploy/heroku-git
 ```
 $ heroku login
 $ heroku git:remote -a pkob
