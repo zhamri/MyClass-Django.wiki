@@ -46,6 +46,7 @@ https://pkob.herokuapp.com/pkob/customer/
 
 ## Run this if the static folder is not configured
 ```
+$ heroku logs --tail
 $ heroku config:set DISABLE_COLLECTSTATIC=1
 ```
 
