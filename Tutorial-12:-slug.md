@@ -23,3 +23,25 @@ urlpatterns = [
 ]
 ```
 > slug:slug
+
+## Update App_Customer/`views.py`
+```python
+...
+...
+
+def customer_detail(request, slug):
+    customer = Customer.objects.get(slug=slug) 
+    return render(request, 'App_Customer/customer_detail.html', context={'customer': customer})
+
+```
+> slug, slug=slug
+
+
+## Run
+```
+http://127.0.0.1:8000/pkob/customer/
+
+http://127.0.0.1:8000/pkob/customer/akmal-fikri-zhamri
+
+http://127.0.0.1:8000/pkob/customer/zhamri-che-ani
+```
