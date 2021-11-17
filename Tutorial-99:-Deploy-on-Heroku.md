@@ -29,7 +29,7 @@ heroku
 
 ## update PKOB/`setting.py`
 ```python
-ALLOWED_HOSTS = ['pkob.herokuapp.com']
+ALLOWED_HOSTS = ['127.0.0.1','pkob.herokuapp.com']
 ```
 
 ## Push to Heroku
