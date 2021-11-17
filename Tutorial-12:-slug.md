@@ -2,15 +2,22 @@
 ```python
 ...
 ...
-from django.urls import reverse
-
+from django.utils.text import slugify
 
 class Customer(models.Model):
-	...
-	...
+    ...
+    ...
+    slug = models.SlugField(default="", null=False)
 
+
+    ...
+    ...
     def get_absolute_url(self):	
         return reverse('customer_detail', args=[self.slug])
+
+    def save(self, *args, **kwargs):
+        self.slug = slugify(self.name)
+        super().save(*args, **kwargs)
 ```
 > self.slug
 
@@ -21,7 +28,7 @@ class Customer(models.Model):
 >>> Customer.objects.get(name="Akmal Fikri Zhamri").save()
 ```
 
-## Display slug
+## Display the `slug`
 ```python
 >>> Customer.objects.get(name="Akmal Fikri Zhamri").slug
 'akmal-fikri-zhamri'
