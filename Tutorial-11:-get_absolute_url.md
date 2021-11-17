@@ -1,0 +1,19 @@
+## Update App_Customer/`models.py`
+```python
+class Customer(models.Model):
+	...
+	...
+
+    def get_absolute_url(self):
+        return reverse('customer_detail', args=[self.ic_no])	
+```
+
+## Update App_Customer/templates/App_Customer/`index.html`
+```html
+...
+...
+    <td><a href="{{ customer.get_absolute_url }}">{{ customer.ic_no }}</a></td>
+...
+...
+
+```
