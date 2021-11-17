@@ -15,6 +15,19 @@ class Customer(models.Model):
 > self.slug
 
 
+## Update a record
+```python
+>>> from App_Customer.models import Customer
+>>> Customer.objects.get(name="Akmal Fikri Zhamri").save()
+```
+
+## Display slug
+```python
+>>> Customer.objects.get(name="Akmal Fikri Zhamri").slug
+'akmal-fikri-zhamri'
+```
+
+
 ## Update App_Customer/`urls.py`
 ```python
 urlpatterns = [
