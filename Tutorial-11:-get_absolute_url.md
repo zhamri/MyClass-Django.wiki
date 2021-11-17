@@ -1,5 +1,10 @@
 ## Update App_Customer/`models.py`
 ```python
+...
+...
+from django.urls import reverse
+
+
 class Customer(models.Model):
 	...
 	...
@@ -16,4 +21,24 @@ class Customer(models.Model):
 ...
 ...
 
+```
+> customer.get_absolute_url  
+
+
+## Update App_Customer/`urls.py`
+```python
+urlpatterns = [
+    path('customer/', views.index),
+    path('customer/<int:ic_no>', views.customer_detail, name="customer_detail"),
+]
+```
+
+
+## Run
+```
+http://127.0.0.1:8000/pkob/customer/
+
+http://127.0.0.1:8000/pkob/customer/123
+
+http://127.0.0.1:8000/pkob/customer/123456789012
 ```
