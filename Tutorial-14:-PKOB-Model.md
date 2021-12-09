@@ -52,3 +52,7 @@ class Bantuan(models.Model):
     status = models.CharField(max_length=100, verbose_name='Status')
     note = models.TextField(default="", verbose_name='Nota')
 ```
+
+## References
+1. https://docs.djangoproject.com/en/3.2/topics/db/examples/one_to_one/
+2. https://docs.djangoproject.com/en/3.2/topics/db/examples/many_to_one/
