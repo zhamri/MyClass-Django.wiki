@@ -56,3 +56,4 @@ class Bantuan(models.Model):
 ## References
 1. https://docs.djangoproject.com/en/3.2/topics/db/examples/one_to_one/
 2. https://docs.djangoproject.com/en/3.2/topics/db/examples/many_to_one/
+3. https://docs.djangoproject.com/en/3.2/topics/db/examples/many_to_many/
