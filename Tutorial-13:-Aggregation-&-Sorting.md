@@ -47,3 +47,6 @@ def index(request):
 ```
 http://127.0.0.1:8000/pkob/customer/
 ```
+
+## References
+1. https://docs.djangoproject.com/en/4.0/topics/db/aggregation/
